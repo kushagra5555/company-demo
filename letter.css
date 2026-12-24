@@ -1,0 +1,13 @@
+/* One letter on A4, to print or save as PDF */
+@page{size:A4;margin:24mm 22mm}
+body{font:12pt/1.6 Georgia,"Times New Roman",serif;color:#111;max-width:166mm;margin:18mm auto;padding:0 6mm}
+header{display:flex;justify-content:space-between;gap:10mm;margin-bottom:14mm}header b{font-size:15pt}h1{font-size:14pt;margin:0 0 7mm}p{margin:0 0 4.5mm;overflow-wrap:anywhere}
+footer{display:flex;justify-content:space-between;gap:20mm;margin-top:26mm;break-inside:avoid}footer div{border-top:1px solid #111;padding-top:2mm;min-width:60mm}
+.mark{font:600 11pt/1.4 "Segoe UI",sans-serif;color:#a02c12;border:2px solid;padding:3mm 4mm;margin-bottom:10mm}
+@media print{body{margin:0;padding:0;max-width:none}}
+/* Payslip */
+.slip dl{display:grid;grid-template-columns:42mm 1fr;gap:1.5mm 4mm;margin:0 0 8mm}.slip dt{color:#555}.slip dd{margin:0}
+.slip table{width:100%;border-collapse:collapse;margin-bottom:7mm;break-inside:avoid}.slip th{text-align:left;padding:0 0 2mm}.slip td{padding:1.6mm 0;border-top:1px solid #ccc}.slip td+td{text-align:right;font-variant-numeric:lining-nums tabular-nums}.slip .sum td{border-top-color:#111;font-weight:700}
+.slip .net{display:flex;justify-content:space-between;border:1px solid #111;padding:4mm;font-size:14pt;font-variant-numeric:lining-nums}.slip .small{font-size:10pt;color:#555}
+/* The month on one page */
+.month{font-size:10.5pt;line-height:1.45}.month header{margin-bottom:8mm}.month .halves{display:grid;grid-template-columns:1fr 1fr;gap:10mm;align-items:start}.month h2{font-size:11.5pt;margin:0 0 2mm}.month ul{margin:0 0 5mm;padding-left:5mm}.month li{margin-bottom:1mm}
